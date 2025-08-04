@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+  <student>
+    <name>Tannu</name>
+    <subject>Math</subject>
+    <marks>92</marks>
+  </student>
+  <student>
+    <name>Simran</name>
+    <subject>Science</subject>
+    <marks>88</marks>
+  </student>
+  <student>
+    <name>madhu</name>
+    <subject>English</subject>
+    <marks>85</marks>
+  </student>
+</students>
